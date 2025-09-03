@@ -1,16 +1,46 @@
-# calculator_app
+# 📱 Flutter Calculator App
 
-A new Flutter project.
+A simple and beautiful calculator app built using **Flutter**.  
+This project is made for learning and practicing Flutter concepts such as UI layout, state management, and basic arithmetic operations.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features
+- Perform basic calculations: ➕ Addition, ➖ Subtraction, ✖️ Multiplication, ➗ Division  
+- Responsive and clean UI  
+- Handles error cases like division by zero  
+- Works on Android  
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Tech Stack
+- [Flutter](https://flutter.dev/) (Dart)  
+- Material Design Widgets  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 📸 Screenshots
+_Add screenshots here once available_  
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Install [Flutter SDK](https://flutter.dev/docs/get-started/install)  
+- Android Studio / VS Code with Flutter plugin  
+- Emulator or Android device for testing  
+
+### Installation & Run
+```bash
+# Clone this repo
+git clone https://github.com/Adityak12312/flutter-calculator.git
+
+# Go into the project folder
+cd flutter-calculator
+
+# Get dependencies
+flutter pub get
+
+# Run the app
+flutter run
